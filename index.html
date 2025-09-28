@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Learning Support Portal</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { background-color: #f0f2f5; }
+    header { background-color: #4CAF50; color: white; padding: 30px 0; text-align: center; }
+    header h1 { margin-bottom: 5px; }
+    .card:hover { transform: translateY(-5px); transition: 0.3s; }
+    #searchInput { margin-bottom: 30px; }
+    .icon-green { color: #28a745; }
+    .icon-blue { color: #007bff; }
+    .icon-orange { color: #fd7e14; }
+    .highlight-card { background-color: #ffc107; color: #212529; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>E-Learning Support Portal</h1>
+    <p>Government Schemes, Scholarships &amp; Resources for Students</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Portal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#schemes">Schemes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#scholarships">Scholarships</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Download PDF Button -->
+  <div class="container my-4 text-center">
+    <button class="btn btn-success btn-lg w-100 w-md-auto" id="downloadPdf">
+      <i class="fas fa-download"></i> Download PDF
+    </button>
+  </div>
+
+  <!-- Search Bar -->
+  <section class="container my-4">
+    <input type="text" class="form-control" id="searchInput" onkeyup="filterCards()" placeholder="Search schemes or scholarships...">
+  </section>
+
+  <!-- Schemes Section -->
+  <section id="schemes" class="container my-5">
+    <h2 class="text-success mb-4">Government E-Learning Schemes</h2>
+    <div class="row g-4" id="schemesCards">
+
+      <!-- Highlight Card -->
+      <div class="col-12">
+        <div class="card p-4 text-center highlight-card mb-4">
+          <i class="fas fa-link fa-2x mb-2"></i>
+          <a href="#" target="_blank" class="h5 d-block fw-bold">Consolidated Government Schemes &amp; Scholarships Portal</a>
+          <p class="mt-2">One place to access free laptops, scholarships, and e-learning support for economically challenged students.</p>
+        </div>
+      </div>
+
+      <!-- Scheme Cards -->
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-laptop icon-green fa-2x mb-2"></i>
+          <a href="https://services.india.gov.in/service/detail/apply-for-laptop-grant-for-students-of-selected-post-matric-courses-kerala" target="_blank" class="h6 d-block">Free Laptop Scheme (Kerala)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-laptop icon-green fa-2x mb-2"></i>
+          <a href="https://gnit.ac.in/wp-content/uploads/2025/01/Govt-Initiatives.pdf" target="_blank" class="h6 d-block">AICTE One Student One Laptop Yojana</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-laptop icon-green fa-2x mb-2"></i>
+          <a href="https://services.india.gov.in/service/detail/laptop-distribution-scheme-for-meritorious-students-of-class-12th-madhya-pradesh" target="_blank" class="h6 d-block">Madhya Pradesh Laptop Distribution Scheme</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Scholarships Section -->
+  <section id="scholarships" class="container my-5">
+    <h2 class="text-primary mb-4">Scholarships for Students</h2>
+    <div class="row g-4" id="scholarshipCards">
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-award icon-blue fa-2x mb-2"></i>
+          <a href="https://scholarships.gov.in/" target="_blank" class="h6 d-block">National Scholarship Portal (NSP)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-award icon-blue fa-2x mb-2"></i>
+          <a href="https://socialjustice.gov.in/schemes/25" target="_blank" class="h6 d-block">Post-Matric Scholarship for SC Students</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-award icon-blue fa-2x mb-2"></i>
+          <a href="https://www.education.gov.in/en/nmms" target="_blank" class="h6 d-block">National Means Cum-Merit Scholarship (NMMSS)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-award icon-blue fa-2x mb-2"></i>
+          <a href="https://services.india.gov.in/service/detail/apply-for-post-matric-and-pre-matric-scholarship-scheme-for-st-students" target="_blank" class="h6 d-block">Post-Matric &amp; Pre-Matric Scholarship for ST Students</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section id="resources" class="container my-5">
+    <h2 class="text-warning mb-4">Additional Resources</h2>
+    <div class="row g-4" id="resourceCards">
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-book icon-orange fa-2x mb-2"></i>
+          <a href="https://nroer.gov.in/" target="_blank" class="h6 d-block">National Repository of Open Educational Resources (NROER)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-book icon-orange fa-2x mb-2"></i>
+          <a href="https://ndl.iitkgp.ac.in/" target="_blank" class="h6 d-block">National Digital Library of India (NDLI)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-book icon-orange fa-2x mb-2"></i>
+          <a href="https://swayam.gov.in/" target="_blank" class="h6 d-block">Swayam - Online Courses by Government of India</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-book icon-orange fa-2x mb-2"></i>
+          <a href="https://www.nielit.gov.in/content/digital-literacy-courses" target="_blank" class="h6 d-block">National Digital Literacy Mission (NDLM)</a>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6 col-12">
+        <div class="card p-3">
+          <i class="fas fa-book icon-orange fa-2x mb-2"></i>
+          <a href="https://goldenbeeschool.edu.in/digital-literacy/" target="_blank" class="h6 d-block">Digital Literacy &amp; Online Safety Tips</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 bg-dark text-white">
+    © 2025 E-Learning Support Portal | Created by Project Group members 
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Filter Script -->
+  <script><!-- Filter Script -->
+  <script>
+    function filterCards() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const sections = ['schemesCards', 'scholarshipCards', 'resourceCards'];
+      sections.forEach(id => {
+        const cards = document.getElementById(id).getElementsByClassName('card');
+        for (let i = 0; i < cards.length; i++) {
+          const text = cards[i].getElementsByTagName('a')[0].innerText.toLowerCase();
+          cards[i].style.display = text.includes(input) ? '' : 'none';
+        }
+      });
+    }
+  </script>
+
+  <!-- jsPDF Library & PDF Download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    const { jsPDF } = window.jspdf;
+    document.getElementById('downloadPdf').addEventListener('click', () => {
+      const doc = new jsPDF();
+      doc.setFontSize(18);
+      doc.text("E-Learning Support Portal", 14, 20);
+      doc.setFontSize(12);
+      doc.text("Government Schemes, Scholarships & Resources for Students", 14, 30);
+
+      let y = 40;
+
+      function addSection(title, items) {
+        doc.setFontSize(14);
+        doc.setTextColor(34,139,34); // green for headings
+        doc.text(title, 14, y);
+        y += 6;
+        doc.setFontSize(12);
+        doc.setTextColor(0,0,0);
+        items.forEach(item => {
+          if(y > 280) { doc.addPage(); y = 20; }
+          doc.text(`• ${item.name} - ${item.link}`, 14, y);
+          y += 6;
+        });
+        y += 6;
+      }
+
+      const highlight = [{name:"Consolidated Portal Suggestion", link:"One place to access free laptops, scholarships, and e-learning support"}];
+      const schemes = [
+        {name: "Free Laptop Scheme (Kerala)", link: "https://services.india.gov.in/service/detail/apply-for-laptop-grant-for-students-of-selected-post-matric-courses-kerala"},
+        {name: "AICTE One Student One Laptop Yojana", link: "https://gnit.ac.in/wp-content/uploads/2025/01/Govt-Initiatives.pdf"},
+        {name: "Madhya Pradesh Laptop Distribution Scheme", link: "https://services.india.gov.in/service/detail/laptop-distribution-scheme-for-meritorious-students-of-class-12th-madhya-pradesh"}
+      ];
+      const scholarships = [
+        {name: "National Scholarship Portal (NSP)", link: "https://scholarships.gov.in/"},
+        {name: "Post-Matric Scholarship for SC Students", link: "https://socialjustice.gov.in/schemes/25"},
+        {name: "National Means Cum-Merit Scholarship (NMMSS)", link: "https://www.education.gov.in/en/nmms"},
+        {name: "Post-Matric & Pre-Matric Scholarship for ST Students", link: "https://services.india.gov.in/service/detail/apply-for-post-matric-and-pre-matric-scholarship-scheme-for-st-students"}
+      ];
+      const resources = [
+        {name: "NROER - National Repository of Open Educational Resources", link: "https://nroer.gov.in/"},
+        {name: "NDLI - National Digital Library of India", link: "https://ndl.iitkgp.ac.in/"},
+        {name: "Swayam - Online Courses", link: "https://swayam.gov.in/"},
+        {name: "NDLM - National Digital Literacy Mission", link: "https://www.nielit.gov.in/content/digital-literacy-courses"},
+        {name: "Digital Literacy & Online Safety Tips", link: "https://goldenbeeschool.edu.in/digital-literacy/"}
+      ];
+
+      addSection("Portal Highlight", highlight);
+      addSection("Government E-Learning Schemes", schemes);
+      addSection("Scholarships for Students", scholarships);
+      addSection("Additional Resources", resources);
+
+      doc.save("E-Learning_Support_Portal.pdf");
+    });
+  </script>
+
+
+</body></html>
